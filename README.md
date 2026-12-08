@@ -2,6 +2,27 @@
 
 Official Homebrew tap for the RitualDev-Lab AI agent defense, sandboxing, and governance suite.
 
+### Zero-Friction 30-Second Quickstart (macOS / Linux)
+
+```bash
+brew install ritualdev-lab/tap/poly ritualdev-lab/tap/agentshield
+```
+
+<p align="center">
+  <img src="assets/demo.gif" alt="RitualDev Homebrew Tap Demo" width="820" />
+</p>
+
+> 7-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): Installing verified native RitualDev CLI binaries cleanly via Homebrew.
+
+### Hard Benchmarks: Source Build vs Prebuilt Tap
+
+| Install Method | Cloning + Compiling From Source | `brew tap ritualdev-lab/tap` | Improvement |
+| :--- | :---: | :---: | :---: |
+| **Runtime prerequisites** | Node.js / Rust / Python toolchains | **Zero runtime dependencies** | **Standalone signed binaries** |
+| **Updates & rollbacks** | Manual `git pull && build` | **Single `brew upgrade`** | **SHA-256 verified bottles** |
+| **Setup time** | Several minutes | **< 10 seconds** | **Instant `PATH` availability** |
+
+
 ## 🚀 Installation
 
 Add this tap to your local Homebrew:
