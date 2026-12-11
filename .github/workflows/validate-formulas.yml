@@ -19,6 +19,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      - name: Homebrew strict audit (Linuxbrew, when available)
+        continue-on-error: true
+        run: |
+          set +e
+          if command -v brew >/dev/null 2>&1; then
+            brew audit --strict Formula/*.rb
+          elif [ -x /home/linuxbrew/.linuxbrew/bin/brew ]; then
+            /home/linuxbrew/.linuxbrew/bin/brew audit --strict Formula/*.rb
+          else
+            echo "brew not installed on this runner — strict audit skipped (ruby + sha256 gates below still run)"
+          fi
+
       - name: Check Ruby syntax across all formulas
         run: |
           set -euo pipefail
