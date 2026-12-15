@@ -3,8 +3,8 @@ require "language/node"
 class Agentshield < Formula
   desc "Enterprise Zero-Leak Secret Defense & Kernel Sandbox for Autonomous AI Coding Agents"
   homepage "https://ritualdev.in/agentshield"
-  url "https://registry.npmjs.org/@ritualdev-lab/agentshield/-/agentshield-0.2.4.tgz"
-  sha256 "26841c89312c943a23457019bee8a7caf0a806bf3664421a68541490d116bfa9"
+  url "https://registry.npmjs.org/@ritualdev-lab/agentshield/-/agentshield-0.2.5.tgz"
+  sha256 "380eb1df686be289c24579712fe41c8dbf7402356bd2361be64e10ab87c0857f"
   license "MIT"
 
   depends_on "node"
@@ -15,6 +15,6 @@ class Agentshield < Formula
   end
 
   test do
-    assert_match "0.2.4", shell_output("#{bin}/agentshield --version")
+    assert_match "0.2.5", shell_output("#{bin}/agentshield --version")
   end
 end
